@@ -1,4 +1,3 @@
-```md
 # Olá, eu sou o Artur 👋
 
 🎓 Estudante de Ciência da Computação (UNIFOR)  
