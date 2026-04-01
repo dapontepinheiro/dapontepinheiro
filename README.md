@@ -1,4 +1,10 @@
+<div align="center">
+
 # Olá, eu sou o Artur 👋
+
+### Data & AI Developer
+
+</div>
 
 🎓 Estudante de Ciência da Computação (UNIFOR)  
 📊 Foco em Dados, APIs e Inteligência Artificial  
@@ -13,5 +19,4 @@
 Python | SQL | Power BI | APIs | LLM
 
 ## 📫 Contato
-LinkedIn: www.linkedin.com/in/arturdapontepinheiro
-Email: arturpinheiro895@gmail.com
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arturpinheiro895@gmail.com)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arturdapontepinheiro)
