@@ -1,16 +1,18 @@
-## Hi there 👋
+```md
+# Olá, eu sou o Artur 👋
 
-<!--
-**dapontepinheiro/dapontepinheiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação (UNIFOR)  
+📊 Foco em Dados, APIs e Inteligência Artificial  
+🤖 Experiência com LLM, RAG e pipelines de dados  
 
-Here are some ideas to get you started:
+## 🚀 Projetos em destaque
+- ChatSeca – IA para recursos hídricos (RAG + LLM)
+- Assistente de apostas com análise de dados esportivos
+- Pipeline ETL + Dashboard do Brasileirão
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias
+Python | SQL | Power BI | APIs | LLM
+
+## 📫 Contato
+LinkedIn: www.linkedin.com/in/arturdapontepinheiro
+Email: arturpinheiro895@gmail.com
